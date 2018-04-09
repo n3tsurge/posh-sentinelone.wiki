@@ -2,9 +2,10 @@
 
 A PowerShell module for interacting with the SentinelOne management API
 
-# Getting Started
+# Topics
 
-## Installation
-
-## Basic Usage
+- [Installation](installation)
+- Basic Usage
+- Advanced Examples
+- Commands
 
